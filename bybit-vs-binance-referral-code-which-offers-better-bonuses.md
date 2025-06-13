@@ -36,7 +36,7 @@ Choosing the right crypto exchange and referral code can significantly impact yo
 
 ---
 
-## Comparison Table: Bybit BYHUB vs Binance PSJGLEK3/QH6V74V5
+## Comparison Table: Bybit BYHUB vs Binance GTKTSIOD
 
 | Bonus Type            | Bybit (BYHUB)                      | Binance (GTKTSIOD)              |
 |----------------------|----------------------------------|--------------------------------------------|
